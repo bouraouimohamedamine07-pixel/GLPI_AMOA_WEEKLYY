@@ -157,7 +157,7 @@ DEFAULT_RULES = {
     ],
     "Amélioration": [
         "amélioration", "optimiser", "optimisation",
-        "évolution", "ajout", "améliorer", "amélioré"
+        "évolution", "ajout", "améliorer", "amélioré", "WF", "Workflow"
     ],
     "Nouvelle demande": [
         "nouvelle demande", "nouveau besoin",
@@ -188,7 +188,7 @@ DEFAULT_RULES = {
     "Correction": [
         "corriger", "correction", "rectifier",
         "mauvaise donnée", "erreur de saisie",
-        "donnée incorrecte", "modifier une erreur"
+        "donnée incorrecte", "modifier une erreur", "Modifier", "Valider", "Supprimer", "Corriger"
     ],
     "Accès": [
         "accès", "acces", "habilitation", "habilitations",
