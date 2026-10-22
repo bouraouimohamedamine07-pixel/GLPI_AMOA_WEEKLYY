@@ -796,7 +796,9 @@ init_db()
 
 st.markdown("# BKFI AMOA — GLPI Weekly")
 
-st.caption("Plateforme de pilotage des tickets GLPI.")
+st.caption(
+    "Plateforme de pilotage des tickets GLPI."
+)
 
 
 # -----------------------------
