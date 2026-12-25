@@ -1410,14 +1410,7 @@ elif page == "Référentiel / IA":
 
     rules = load_rules()
 
-    st.write(
-        "Chaque ticket reçoit une **Catégorie** parmi : "
-        + ", ".join(f"**{k}**" for k in rules)
-        + ". Si aucun mot-clé ne correspond, le système analyse le sens "
-        "du texte (titre + description + catégorie GLPI) et choisit "
-        "automatiquement la catégorie la plus proche, en "
-        "s'appuyant sur les tickets déjà classés et sur les corrections manuelles."
-    )
+  
 
     st.markdown("### Moteur IA — Embeddings local (pour les tickets sans mot-clé)")
 
