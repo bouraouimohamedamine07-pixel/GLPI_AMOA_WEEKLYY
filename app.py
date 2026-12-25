@@ -1412,9 +1412,7 @@ elif page == "Référentiel / IA":
 
   
 
-    st.markdown("### Moteur IA — Embeddings local (pour les tickets sans mot-clé)")
 
-    st.caption("Comprend le sens du texte. Tourne en local : les données ne sortent pas du PC.")
 
     if not EMBED_AVAILABLE:
         st.warning(
